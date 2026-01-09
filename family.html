@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+    <title>WEBSITE</title>
+  <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+    <title>WEBSITE</title>
+    <link rel = "stylesheet" href = "styles.css"> 
+
+  </head>
+
+    <div class = "floating-clock"> MALAYSIA TIME <span id = "clock"></span></div>
+      <script> function updateClock() { const now = new Date(); const options = { timeZone:'Asia/Kuala_Lumpur', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+        document.getElementById('clock').textContent = now.toLocaleTimeString('en-MY', options); }
+        setInterval(updateClock, 1000); updateClock();
+      </script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #F2CFDC;
+      padding: 20px;
+    }
+
+    .family-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 0 70px;
+    }
+
+    .family-grid figure {
+      background: white;
+      border-radius: 22px;
+      padding: 18px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .family-grid figure:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .family-grid img {
+      width: 90%;
+      border-radius: 10px;
+    }
+  </style>
+
+  <body>
+
+    <header class = "banner">
+        <marquee loop = "10"><h1>WELCOME TO MY VERY FIRST WEBSITE! PLEASE GIVE IT A WATCH!</h1></marquee>
+    </header>
+
+  <main class = "content"></main>    
+
+  <body>
+
+    <header class = "navbar">
+      <div class  ="logo">
+      <span class = "logo-icon">🐰</span>
+      <h1>AIN'S WEBSITE</h1>
+      <span class="logo-icon">🐰</span>
+      </div>
+    <nav class = "nav-links">
+      <a href = "home.html"></i>HOME</a>
+      <a href = "about_me.html"></i>ABOUT ME</a>
+      <a href = "education.html"></i>EDUCATION</a>
+      <a href = "family.html"></i>FAMILY</a>
+      <a href = "gallery.html"></i>GALLERY</a>
+      <a href = "contacts.html"></i>CONTACTS</a>
+    </nav>
+    </header>
+
+    <hr size = "5" color = "black">
+    <div align = "center"></div>
+    </hr size = "5" color = "black">
+    <div align = "center" style>
+        
+    <h2>MY LOVELY FAMILY</h2>
+      <section class = "family-grid">
+        <figure>
+        <img src = "images/family4 (1).jpeg">
+      </figure>
+      <figure>
+        <img src = "images/family4 (2).jpeg">
+      </figure>
+      <figure>
+        <img src = "images/family4 (3).jpeg">
+      </figure>
+      <figure>
+        <img src = "images/family1.jpeg">
+      </figure>  
+    </section>
+
+  <footer class = "site-footer">
+    💗 Originally Created By Ain
+  </footer>
+
+    <hr size = "5" color = "black">
+    <div align = "center"></div>
+    </hr size = "5" color = "black">
+    <div align = "center" style>    
+
+</body>
+</html>

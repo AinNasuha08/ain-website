@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+    <title>WEBSITE</title>
+  <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+    <title>WEBSITE</title>
+    <link rel = "stylesheet" href = "styles.css"> 
+
+  </head>
+
+    <div class = "floating-clock"> MALAYSIA TIME <span id = "clock"></span></div>
+      <script> function updateClock() { const now = new Date(); const options = { timeZone:'Asia/Kuala_Lumpur', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+        document.getElementById('clock').textContent = now.toLocaleTimeString('en-MY', options); }
+        setInterval(updateClock, 1000); updateClock();
+      </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #F2CFDC;
+      padding: 20px;
+    }
+
+    .gallery-title {
+      text-align: center;
+      font-size: 28px;
+      margin: 50px 0 20px;
+      color: #8b2f4a;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      padding: 0 60px;
+    }
+
+    .gallery-grid figure {
+      background: white;
+      border-radius: 20px;
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .gallery-grid figure:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .gallery-grid h4 {
+      margin-top: 12px;
+      color: #6b1f38;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      padding: 0 60px;
+    }
+
+    .video-grid figure {
+      background: white;
+      border-radius: 22px;
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .video-grid figure:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .video-grid video {
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    .video-grid h4 {
+      margin-top: 12px;
+      color: #6b1f38;
+    }
+
+    .video-grid p {
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+
+  <body>
+
+    <header class = "banner">
+        <marquee loop = "10"><h1>WELCOME TO MY VERY FIRST WEBSITE! PLEASE GIVE IT A WATCH!</h1></marquee>
+    </header>
+
+  <main class = "content"></main>    
+
+  <body>
+
+    <header class = "navbar">
+      <div class  ="logo">
+      <span class = "logo-icon">🐰</span>
+      <h1>AIN'S WEBSITE</h1>
+      <span class="logo-icon">🐰</span>
+      </div>
+    <nav class = "nav-links">
+      <a href = "home.html"></i>HOME</a>
+      <a href = "about_me.html"></i>ABOUT ME</a>
+      <a href = "education.html"></i>EDUCATION</a>
+      <a href = "family.html"></i>FAMILY</a>
+      <a href = "gallery.html"></i>GALLERY</a>
+      <a href = "contacts.html"></i>CONTACTS</a>
+    </nav>
+    </header>
+
+    <hr size = "5" color = "black">
+    <div align = "center"></div>
+    </hr size = "5" color = "black">
+    <div align = "center" style>
+
+    <h2>ALL ABOUT MATCHA</h2>
+      <section class = "gallery-grid">
+        <figure>
+          <img src = "images/matcha5.jpeg">
+          <figcaption>
+            <h4>Niko Neko Cafe @ Damansara</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/matcha9.jpeg">
+          <figcaption>
+            <h4>Chabashira @ TRX</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/matcha8.jpeg">
+          <figcaption>
+            <h4>Oh Cha Matcha @ OneUtama</h4>
+          </figcaption>
+        </figure>
+      </section>
+    <h2>FOODS</h2>
+      <section class = "gallery-grid">
+        <figure>
+          <img src = "images/food3.jpeg">
+          <figcaption>
+            <h4>POKOK @ LaLaport</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/food2.jpeg">
+          <figcaption>
+            <h4>Kenny Hills Bakers @ KL Est Mall</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/food7.jpeg">
+          <figcaption>
+            <h4>Croffles @ Today's By Dalton</h4>
+          </figcaption>
+        </figure>
+      </section>  
+    <h2>NATURE</h2>
+      <section class = "gallery-grid">
+        <figure>
+          <img src = "images/scenery2.jpeg">
+          <figcaption>
+            <h4>Sky</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src  ="images/scenery1.jpeg">
+          <figcaption>
+            <h4>River</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/scenery4.jpeg">
+          <figcaption>
+            <h4>Beach</h4>
+          </figcaption>
+        </figure>
+      </section>
+    <h2>DUMPS</h2>
+      <section class = "gallery-grid">
+        <figure>
+          <img src = "images/scenery10.jpeg">
+          <figcaption>
+            <h4>Wall's Art</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/scenery9.jpeg">
+          <figcaption>
+            <h4>Figure Decoration</h4>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src = "images/flower.jpeg">
+          <figcaption>
+            <h4>Books</h4>
+          </figcaption>
+        </figure>
+      </section>    
+    <h2>VIDEOS</h2>
+      <section class = "video-grid">
+        <figure>
+          <video controls autoplay mutes loop>
+            <source src = "video/beach.mp4" type="video/mp4">
+            <source src = "video/beach.mp4" type="video/ogg">      
+          </video>
+            <figcaption>
+              <h4>Beach</h4>
+            </figcaption>
+        </figure>
+        <figure>
+          <video controls autoplay mutes loop>
+            <source src = "video/bookxcess.mp4" type="video/mp4">
+            <source src = "video/bookxcess.mp4" type="video/ogg">    
+          </video>
+            <figcaption>
+              <h4>BookXcess @ LaLaport</h4>
+            </figcaption>
+        </figure>
+        <figure>
+          <video controls autoplay mutes loop>
+            <source src = "video/chabashira.mp4" type="video/mp4">
+            <source src = "video/chabashira.mp4" type="video/ogg">
+          </video>
+          <figcaption>
+            <h4>Chabashira @ TRX</h4>
+          </figcaption>
+        </figure>
+      </section>
+
+    <footer class = "site-footer">
+      💗 Originally Created By Ain
+    </footer>
+
+    <hr size = "5" color = "black">
+    <div align = "center"></div>
+    </hr size = "5" color = "black">
+    <div align = "center" style>    
+
+</body>
+</html>

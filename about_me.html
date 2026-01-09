@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+    <title>WEBSITE</title>
+  <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+    <title>WEBSITE</title>
+    <link rel = "stylesheet" href = "styles.css"> 
+
+  </head>
+
+    <div class = "floating-clock"> MALAYSIA TIME <span id = "clock"></span></div>
+      <script> function updateClock() { const now = new Date(); const options = { timeZone:'Asia/Kuala_Lumpur', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+        document.getElementById('clock').textContent = now.toLocaleTimeString('en-MY', options); }
+        setInterval(updateClock, 1000); updateClock();
+      </script>
+
+  <body link = "black" vlink = "black" alink = "black">
+
+    <header class = "banner">
+      <marquee loop = "10"><h1>WELCOME TO MY VERY FIRST WEBSITE! PLEASE GIVE IT A WATCH!</h1></marquee>
+    </header>
+
+    <main class = "content"></main>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #F2CFDC;
+      padding: 20px;
+    }
+
+    table {
+      width: 50%;
+      margin: 30px auto;
+      border-collapse: separate;
+      font-family: monospace;
+      border-radius: 50px;       
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #f2a6c1;
+      padding: 10px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    th {
+      background-color: #f8c8dc;
+      width: 30%;
+      font-weight: bold;
+    }
+
+    td {
+      background-color: #fff;
+    }
+
+  </style>
+
+  <body>
+
+    <header class = "navbar">
+      <div class  ="logo">
+      <span class = "logo-icon">🐰</span>
+      <h1>AIN'S WEBSITE</h1>
+      <span class="logo-icon">🐰</span>
+      </div>
+    <nav class = "nav-links">
+      <a href = "home.html"></i>HOME</a>
+      <a href = "about_me.html"></i>ABOUT ME</a>
+      <a href = "education.html"></i>EDUCATION</a>
+      <a href = "family.html"></i>FAMILY</a>
+      <a href = "gallery.html"></i>GALLERY</a>
+      <a href = "contacts.html"></i>CONTACTS</a>
+    </nav>
+    </header>
+
+    <hr size = "5" color = "black">
+    <div align = "center"></div>
+    </hr size = "5" color = "black">
+    <div align = "center">
+
+  <style>
+    .profile-section {
+      width: 90%;
+      margin: 50px auto;
+      overflow: hidden;
+    }
+
+    .photo-box {
+      float: left;
+      width: 40%;
+      text-align: center;
+    }
+
+    .photo-box img {
+      width: 80%;
+      border-radius: 22px;
+      border: 8px solid white;
+      padding: 4px;
+      background: white;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-style: italic;
+      color: #000000;
+    }
+
+    .biodata-box {
+      float: right;
+      width: 55%;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    th {
+      background-color: #d46a9c;
+      color: white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    td {
+      background-color: white;
+      padding: 12px;
+    }
+
+    .map-section {
+      clear: both;
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .map-section iframe {
+      width: 60%;
+      height: 300px;
+      border-radius: 20px;
+      border: 10px;
+      border-color: #8b2f4a;
+    }
+
+    .favourite-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px;
+      flex-wrap: wrap;
+    }
+
+    .favourite-card {
+      background: #010101;
+      border-radius: 28px;
+      padding: 16px;
+      width: 260px;
+      text-align: center;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .favourite-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .favourite-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 20px;
+      transition: transform 0.4s ease;
+    }
+
+    .favourite-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .favourite-card figcaption {
+      margin-top: 10px;
+    }
+
+    .favourite-card a {
+      text-decoration: none;
+        color: #ffffff;
+      font-size: 18px;
+      font-weight: bold;
+      font-family: monospace;
+    }
+
+    .favourite-card a:hover {
+      color: #f18fae;
+    }
+
+    @media (max-width: 100px) {
+        .favourite-card {
+          width: 50%;
+        }
+    }
+  </style>
+
+    <h2>────────୨ৎ────────</h2>
+    <h2>GET TO KNOW ME</h2>
+    <h2>────────୨ৎ────────</h2>
+
+  <section class = "profile-section">
+    <div class = "photo-box">
+      <img src = "images/biodata_picture.jpeg">
+        <p class = "caption">Hello everyone! My name is Ain and I'm a student in Diploma of Information Science. I'm in my last year of diploma. On the right side is my biodata where you can learn more about me.
+        </p>
+    </div>
+    <div class = "biodata-box">
+      <table>
+        <tr>
+          <th>Full Name</th>
+          <td>Nur Ain Nasuha Binti Mohamad Ghazali</td>
+        </tr>
+        <tr>
+          <th>Birth Date</th>
+          <td>23 August 2005</td>
+        </tr>
+        <tr>
+          <th>Age</th>
+          <td>20 years old</td>
+        </tr>
+        <tr>
+          <th>Nationality</th>
+          <td>Malaysian</td>
+        </tr>
+        <tr>
+          <th>Hometown</th>
+          <td>Rawang, Selangor</td>
+        </tr>
+        <tr>
+          <th>Place of Birth</th>
+          <td>Hospital Kuala Lumpur</td>
+        </tr>
+        <tr>
+          <th>Religion</th>
+          <td>Islam</td>
+        </tr>
+      </table>
+  </div>
+  </section>
+
+  <section class = "map-section">
+    <iframe src = "https://www.google.com/maps?q=Rawang&output=embed" allowfullscreen = "" loading = "lazy">
+  </iframe>
+  </section>
+
+  <h2>FAVOURITE ARTIST</h2>
+
+<section class = "favourite-row">
+
+    <figure class = "favourite-card">
+        <img src = "images/bts.jpeg">
+        <figcaption>
+            <a href = "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX?si=_luUmn7aTsOV0ljL3qFfIQ" target = "_blank">
+                BTS
+            </a>
+        </figcaption>
+    </figure>
+
+    <figure class = "favourite-card">
+        <img src = "images/taylor.jpeg">
+        <figcaption>
+            <a href = "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02?si=0TppNIlCStudH3jb4EyZzA" target = "_blank">
+                Taylor Swift
+            </a>
+        </figcaption>
+    </figure>
+
+    <figure class = "favourite-card">
+        <img src = "images/daniel.jpeg">
+        <figcaption>
+            <a href = "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA?si=kMyKxq-PQwae2qAbi02ZWg" target = "_blank">
+                Daniel Caesar
+            </a>
+        </figcaption>
+    </figure>
+
+</section>
+
+  <footer class = "site-footer">
+    💗 Originally Created By Ain
+  </footer>
+
+    <hr size = "5" color = "black">
+    <div align = "center"></div>
+    </hr size = "5" color = "black">
+    <div align = "center" style>    
+
+</body>
+</html>
